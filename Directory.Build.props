@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Authors>Olawale Lawal</Authors>
+    <Copyright>Copyright (c) 2026 Olawale Lawal</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://olawalelawal.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/lawale/payment-provider-health-check</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Version>0.1.0</Version>
+    <PackageVersion>0.1.0</PackageVersion>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>PaymentProviderHealthCheck.AspNetCore</PackageId>
+    <Description>ASP.NET Core DI extensions and health dashboard for PaymentProviderHealthCheck</Description>
+    <PackageTags>payments;health-check;aspnetcore;fintech</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PaymentProviderHealthCheck.Core\PaymentProviderHealthCheck.Core.csproj" />
+  </ItemGroup>
+
+</Project>

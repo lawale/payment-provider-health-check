@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>PaymentProviderHealthCheck</PackageId>
+    <Description>Health scoring, circuit breaking, and intelligent routing for payment provider integrations</Description>
+    <PackageTags>payments;health-check;circuit-breaker;routing;fintech</PackageTags>
+  </PropertyGroup>
+
+</Project>

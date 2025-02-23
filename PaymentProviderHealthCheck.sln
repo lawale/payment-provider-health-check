@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DC565DFD-033A-4B57-B5ED-65330EDEE741}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentProviderHealthCheck.Core", "src\PaymentProviderHealthCheck.Core\PaymentProviderHealthCheck.Core.csproj", "{10FC3B57-9EE5-4108-97B9-662BB3F67C76}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentProviderHealthCheck.AspNetCore", "src\PaymentProviderHealthCheck.AspNetCore\PaymentProviderHealthCheck.AspNetCore.csproj", "{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A3786FD3-4FC8-4E06-9486-A4417614CA4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentProviderHealthCheck.Core.Tests", "tests\PaymentProviderHealthCheck.Core.Tests\PaymentProviderHealthCheck.Core.Tests.csproj", "{4A06E5EA-9A1E-41D0-85F3-F0068B513F57}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{F7523380-87F9-4CC0-9B60-DA98B6BE3330}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentProviderHealthCheck.Sample", "samples\PaymentProviderHealthCheck.Sample\PaymentProviderHealthCheck.Sample.csproj", "{213ED35E-74A7-4A2C-A483-987558222B9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10FC3B57-9EE5-4108-97B9-662BB3F67C76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10FC3B57-9EE5-4108-97B9-662BB3F67C76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10FC3B57-9EE5-4108-97B9-662BB3F67C76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10FC3B57-9EE5-4108-97B9-662BB3F67C76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A06E5EA-9A1E-41D0-85F3-F0068B513F57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A06E5EA-9A1E-41D0-85F3-F0068B513F57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A06E5EA-9A1E-41D0-85F3-F0068B513F57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A06E5EA-9A1E-41D0-85F3-F0068B513F57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{213ED35E-74A7-4A2C-A483-987558222B9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{213ED35E-74A7-4A2C-A483-987558222B9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{213ED35E-74A7-4A2C-A483-987558222B9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{213ED35E-74A7-4A2C-A483-987558222B9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10FC3B57-9EE5-4108-97B9-662BB3F67C76} = {DC565DFD-033A-4B57-B5ED-65330EDEE741}
+		{8E4B078B-536B-499D-AF1B-F6B73F7D7C0B} = {DC565DFD-033A-4B57-B5ED-65330EDEE741}
+		{4A06E5EA-9A1E-41D0-85F3-F0068B513F57} = {A3786FD3-4FC8-4E06-9486-A4417614CA4B}
+		{213ED35E-74A7-4A2C-A483-987558222B9C} = {F7523380-87F9-4CC0-9B60-DA98B6BE3330}
+	EndGlobalSection
+EndGlobal
