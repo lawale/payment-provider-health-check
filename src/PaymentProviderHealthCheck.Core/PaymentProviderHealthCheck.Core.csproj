@@ -6,4 +6,8 @@
     <PackageTags>payments;health-check;circuit-breaker;routing;fintech</PackageTags>
   </PropertyGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="PaymentProviderHealthCheck.Core.Tests" />
+  </ItemGroup>
+
 </Project>
