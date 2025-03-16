@@ -249,49 +249,6 @@ new FallbackOptions
 }
 ```
 
-## Project Structure
-
-```
-PaymentProviderHealthCheck.sln
-src/
-  PaymentProviderHealthCheck.Core/
-    CircuitBreaker/
-      CircuitBreakerOptions.cs    # Breaker configuration
-      CircuitState.cs             # Closed, Open, HalfOpen, Recovering
-      PaymentCircuitBreaker.cs    # State machine with gradual recovery
-    Providers/
-      ProviderRegistration.cs     # Provider capabilities (methods, currencies, fees)
-      ProviderRegistry.cs         # Registration + eligibility filtering
-    Routing/
-      IRoutingStrategy.cs         # Strategy interface
-      PriorityStrategy.cs         # Highest score wins
-      WeightedHealthStrategy.cs   # Probabilistic by score
-      RoundRobinWeightedStrategy.cs  # Round-robin biased by score
-      LowestCostStrategy.cs       # Cheapest above health threshold
-      PaymentRouter.cs            # Orchestrates strategy + fallback chain
-      FallbackOptions.cs          # Retry configuration
-      ProviderCandidate.cs        # Candidate with score + eligibility
-      RoutingResult.cs            # Decision + attempt history
-    ErrorCategory.cs              # Timeout, ServerError, Declined, etc.
-    HealthMetrics.cs              # Aggregated metrics snapshot
-    HealthStatus.cs               # Healthy, Degraded, Unhealthy, Down
-    IHealthMetricsStore.cs        # Storage abstraction
-    InMemoryHealthMetricsStore.cs # Thread-safe in-memory implementation
-    ProviderHealthScore.cs        # Composite score with breakdown
-    ProviderHealthScorer.cs       # Scoring engine with stepped functions
-    ScoringWeights.cs             # Configurable dimension weights
-    TransactionOutcome.cs         # Individual transaction record
-  PaymentProviderHealthCheck.AspNetCore/
-    ServiceCollectionExtensions.cs  # AddPaymentProviderHealthCheck() DI
-samples/
-  PaymentProviderHealthCheck.Sample/
-    Program.cs                    # Console app demonstrating all features
-tests/
-  PaymentProviderHealthCheck.Core.Tests/
-    HealthScorerTests.cs
-    CircuitBreakerTests.cs
-```
-
 ## Building
 
 ```bash
